@@ -7,4 +7,4 @@
 
 ## The visual interface of corpus
 
-Use [robomongo](https://robomongo.org/download) to connect the database(166.111.139.42:27017)
+Use [robomongo](https://robomongo.org/download) to connect 42 database
