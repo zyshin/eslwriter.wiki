@@ -1,5 +1,11 @@
 Welcome to the ESLWriter wiki!
 
+## Menu
+* [[Corpus Building]]
+* [[Send Emails to All Users]]
+* [[Technology Required]]
+* [[Lab Resources]]
+
 ## Update log
 ### 2017.11.05
 Add all prepositions to MongoDB's `common.thesaurus` to make them synonymous with each other, using the following script:
