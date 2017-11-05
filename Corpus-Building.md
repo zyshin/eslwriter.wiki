@@ -7,7 +7,7 @@
 
 ## The visual interface of corpus
 
-Use [robomongo](https://robomongo.org/download) to connect 42 database
+Use [Mongo 3T (formerly Robomongo)](https://robomongo.org/download) to connect 42 database
 
 ## MongoDB database design
 ```javascript
