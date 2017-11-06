@@ -1,26 +1,33 @@
 Here are links to documentation and tutorials that teach you about the various technologies used in ESLWriter.
 
 ## Soft skills required from you before joining us:
-* **English thinking**, for example:
+* **English thinking**, including:
   * searching information with English queries on **Google**
   * distinguishing and reading **OFFICIAL documents** in English
   * finding solutions to technical problems on **Stack Overflow**
 * formatting and styling messages with **[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)** in Slack
-* **proficient Python** programming
-* **Linux shell**
+* **proficient Python** programming (at least more than [小白的Python新手教程](https://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000))
+* **Linux shell** ([《鸟哥的Linux私房菜》](http://cn.linux.vbird.org/linux_basic/linux_basic.php))
 
-We recommend using [Sublime Text 3](https://www.sublimetext.com/) as your main code editor. Several ways to make it more powerful for Django projects:
+## Coding Environment
+We recommend using [Sublime Text 3](https://www.sublimetext.com/) as your main code editor, for both frontend and backend development. Several ways to make it more powerful for Django projects:
 * Install [Package Control](https://packagecontrol.io/installation) in Sublime Text
-* Find and install package `Djaneiro` in Package Control
-* Other useful packages: `SublimeCodeIntel`, `BracketHighlighter`, `Color Highlighter`, `ConvertToUTF8`
+* Find and install package `SublimeCodeIntel` and `Djaneiro` in Package Control
+* Other useful packages: `BracketHighlighter`, `Color Highlighter`, `ConvertToUTF8`
 
 ## Programming Languages
+
+要开发一个实际可用的B/S系统，需要能够熟练综合运用前端(HTML+CSS+JS)和后端(Python)等核心技术。以下推荐的学习材料由Web最底层开始向上不断封装，实际为了开发方便通常选取最高层的封装工具，但万变都不离底层的原理
+
+HTML + CSS + jQuery基础:
+* http://www.w3school.com.cn/index.html  (in Chinese)
 
 [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
 * [Try JavaScript](https://www.javascript.com/)
 * [Codecademy JavaScript Course](https://www.codecademy.com/learn/javascript)
 * [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
 * [JavaScript Guide](http://www.htmldog.com/guides/javascript/)
+* [小白的零基础JavaScript全栈教程](https://www.liaoxuefeng.com/wiki/001434446689867b27157e896e74d51a89c25cc8b43bdb3000) (in Chinese)
 
 [HTML](https://en.wikipedia.org/wiki/HTML)
 * [Codecademy HTML and CSS Course](https://www.codecademy.com/learn/web)
@@ -38,11 +45,18 @@ We recommend using [Sublime Text 3](https://www.sublimetext.com/) as your main c
 [jQuery](https://en.wikipedia.org/wiki/JQuery)
 * [Codecademy jQuery](https://www.codecademy.com/learn/jquery)
 * [jQuery API](http://api.jquery.com/)
+* http://learn.jquery.com/  (in Chinese)
+* http://www.jquery123.com/  (in Chinese)
 
-[Bootstrap 3](http://v3.bootcss.com/)
+[Bootstrap 3](http://v3.bootcss.com/) ([official webiste in English](https://getbootstrap.com/docs/3.3/))
 * [Basics](http://v3.bootcss.com/css/)
 * [Components](http://v3.bootcss.com/components/)
 * [Advanced Components](http://v3.bootcss.com/javascript/)
+* [Make a website](https://www.codecademy.com/learn/make-a-website)
+
+[Django](https://docs.djangoproject.com/en/1.11/)
+* [Official tutorial](https://docs.djangoproject.com/en/1.11/intro/tutorial01/)
+* [The Django book](http://djangobook.py3k.cn/2.0/)
 
 ## Database
 
