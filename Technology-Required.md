@@ -33,6 +33,7 @@ HTML + CSS + jQuery基础:
 * [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
 * [JavaScript Guide](http://www.htmldog.com/guides/javascript/)
 * [小白的零基础JavaScript全栈教程](https://www.liaoxuefeng.com/wiki/001434446689867b27157e896e74d51a89c25cc8b43bdb3000) (in Chinese)
+* [JavaScript秘密花园](http://bonsaiden.github.io/JavaScript-Garden/zh/): 写js踩过各种坑的，读完豁然开朗
 
 [HTML](https://en.wikipedia.org/wiki/HTML)
 * [Codecademy HTML and CSS Course](https://www.codecademy.com/learn/web)
