@@ -3,7 +3,7 @@ Here are links to documentation and tutorials that teach you about the various t
 ## Soft skills required from you before joining us:
 * **English thinking**, including:
   * searching information with English queries on **Google**
-  * distinguishing and reading **OFFICIAL documents** in English
+  * distinguishing and reading high-quality **OFFICIAL documents** in English
   * finding solutions to technical problems on **Stack Overflow**
 * a sense of nice presentation to others, e.g., formatting and styling messages with **[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)** in Slack
 * **proficient Python** programming (at least more than [小白的Python新手教程](https://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000))
