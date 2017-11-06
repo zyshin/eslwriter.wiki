@@ -17,8 +17,8 @@ We recommend using [Sublime Text 3](https://www.sublimetext.com/) as your main c
 
 ### Code Style
 It is important to keep in mind that your work is in collaboration with others. So, you should align with a standard code style.
-* [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
-* [Code style for frontend](http://codeguide.co/) ([Chinese translation](http://codeguide.bootcss.com/))
+* Python: [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+* HTML+CSS: [Code style for frontend](http://codeguide.co/) ([Chinese translation](http://codeguide.bootcss.com/))
 
 ## Programming Languages
 
