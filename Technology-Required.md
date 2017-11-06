@@ -71,7 +71,7 @@ This is for if you are working on the backend.
 * [Robo 3T](https://robomongo.org/): MongoDB client with GUI
 * [MongoDB Shell (mongo)](https://docs.mongodb.com/getting-started/shell/client/)
 * [PyMongo](https://api.mongodb.com/python/current/): Python interface to MongoDB
-* [SQLite3](https://www.sqlite.org/index.html): default database for models in Django
+* [SQLite3](https://www.sqlite.org/index.html): default SQL database for models in Django
 
 ## Collaboration using Github and Git Bash
 Our typical collaboration workflow (called [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)):
