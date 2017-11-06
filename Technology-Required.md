@@ -5,7 +5,7 @@ Here are links to documentation and tutorials that teach you about the various t
   * searching information with English queries on **Google**
   * distinguishing and reading **OFFICIAL documents** in English
   * finding solutions to technical problems on **Stack Overflow**
-* formatting and styling messages with **[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)** in Slack
+* a sense of nice presentation to others, e.g., formatting and styling messages with **[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)** in Slack
 * **proficient Python** programming (at least more than [小白的Python新手教程](https://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000))
 * **Linux shell** ([《鸟哥的Linux私房菜》](http://cn.linux.vbird.org/linux_basic/linux_basic.php))
 
@@ -14,6 +14,11 @@ We recommend using [Sublime Text 3](https://www.sublimetext.com/) as your main c
 * Install [Package Control](https://packagecontrol.io/installation) in Sublime Text
 * Find and install package `SublimeCodeIntel` and `Djaneiro` in Package Control
 * Other useful packages: `BracketHighlighter`, `Color Highlighter`, `ConvertToUTF8`
+
+### Code Style
+It is important to keep in mind that your work is in collaboration with others. So, you should align with a standard code style.
+* [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+* [Code style for frontend](http://codeguide.co/) ([Chinese translation](http://codeguide.bootcss.com/))
 
 ## Programming Languages
 
@@ -48,7 +53,7 @@ HTML + CSS + jQuery基础:
 * http://learn.jquery.com/  (in Chinese)
 * http://www.jquery123.com/  (in Chinese)
 
-[Bootstrap 3](http://v3.bootcss.com/) ([official webiste in English](https://getbootstrap.com/docs/3.3/))
+[Bootstrap 3](https://getbootstrap.com/docs/3.3/) ([Chinese translated mirror site](http://v3.bootcss.com/))
 * [Basics](http://v3.bootcss.com/css/)
 * [Components](http://v3.bootcss.com/components/)
 * [Advanced Components](http://v3.bootcss.com/javascript/)
@@ -56,7 +61,7 @@ HTML + CSS + jQuery基础:
 
 [Django](https://docs.djangoproject.com/en/1.11/)
 * [Official tutorial](https://docs.djangoproject.com/en/1.11/intro/tutorial01/)
-* [The Django book](http://djangobook.py3k.cn/2.0/)
+* [The Django book](https://djangobook.com/the-django-book/) ([Chinese translation](http://djangobook.py3k.cn/2.0/))
 
 ## Database
 
