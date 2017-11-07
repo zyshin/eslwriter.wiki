@@ -87,7 +87,7 @@ Our typical collaboration workflow (called [Feature Branch Workflow](https://www
 
 注意事项：
 
-0. **勿merge或pull其他分支**，通常新的分支用于探索新改进，最终会**被merge到dev中去**并删除
+0. **勿在自己分支上merge或pull其他分支**，通常新的分支用于探索新改进，最终会**被merge到dev中去**并删除
 1. 自己的分支通常不需要跟进dev的更新，除非dev发布了重要补丁，则应该在收到通知更新后，在自己的分支上用 `git rebase origin/dev` 命令重演分支后的提交和修改
 2. 如果只想将别人的某一次提交而不是整条提交链应用在自己代码上，用 `git cherry pick ...`
 3. 参考[Git教程](https://www.atlassian.com/git/tutorials/)
