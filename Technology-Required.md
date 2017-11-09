@@ -79,6 +79,9 @@ Our typical collaboration workflow (called [Feature Branch Workflow](https://www
 
 0. 克隆远端代码到本地 `git clone ...`，切换到开发分支 `git checkout dev` ，基于开发分支创建自己的分支 `git branch <branch-name>`
 1. **修改前** 用 `git branch` 和 `git pull` 命令，保证永远在正确的分支的最尖端基础上修改。（善用Github网站，多点点上面的各种按钮，比如点击右上角 **Fork按钮旁边的数字** 可以查看远端代码的分支和提交状态）
+
+    1.1. 如果本地彻底改乱了，则用 `git reset --hard origin/<branch>` 命令强行重置成远端的版本，或者直接删除本地分支重新pull
+
 2. **提交前** 先 `git pull` ；如果有冲突pull失败，则运行 `git stash` `git pull` `git stash pop` 的组合，并解决冲突的文件
 3. **查看修改**，用 `git status` 和 `git diff` ，整理规范代码，只 `git add` 确实要提交的文件
 4. **提交修改** `git commit -m "Write an understandable summary"` ，完成一个完整功能会累积1或多次commit，本地提交不满意可以 `--amend` 追加或合并或删除等，直到整理成条理清晰的提交记录
@@ -87,7 +90,7 @@ Our typical collaboration workflow (called [Feature Branch Workflow](https://www
 
 注意事项：
 
-0. **勿在自己分支上merge或pull其他分支**，通常新的分支用于探索新改进，最终会**被merge到dev中去**并删除
-1. 自己的分支通常不需要跟进dev的更新，除非dev发布了重要补丁，则应该在收到通知更新后，在自己的分支上用 `git rebase origin/dev` 命令重演提交 ([原理解释](https://www.atlassian.com/git/tutorials/merging-vs-rebasing))
+0. `git pull` 通常不加参数，特别是如果pull的分支名称不匹配会自动执行merge，应避免
+1. 自己的分支通常不需要跟进dev的更新，除非dev发布了重要补丁，则应该在收到通知更新后，在自己的分支上用 `git rebase origin/dev` 命令重演提交，删除远端Github上的旧分支后再push ([为什么不推荐用merge？](https://www.atlassian.com/git/tutorials/merging-vs-rebasing))
 2. 如果只想将别人的某一次提交而不是整条提交链应用在自己代码上，用 `git cherry pick ...`
 3. 参考[Git教程](https://www.atlassian.com/git/tutorials/)
