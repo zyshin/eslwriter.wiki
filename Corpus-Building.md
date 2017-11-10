@@ -1,9 +1,20 @@
 ## Corpus building procedure
 
-* Download papers(PDF) on the Internet
-* Convert PDF format to TEXT(use [pdftotext](http://www.foolabs.com/xpdf/download.html))
-* Refine papers and Parse them(use Standford CoreNLP)
-* Write into the MongoDB
+* Download paper(PDF) on the Internet with pyspider and save it in the `./papers/` directory
+* Check if the format of paper is correct then remove and record the bad one(use `check_pdf.py`)
+* Run write.py to generate p2t.bat
+```javascript
+'pdftotext.exe -enc ASCII7 -eol unix -nopgbrk ./papers/a.pdf ./extracted/a.txt'
+```
+* Run `p2t.bat` to convert PDF format of papers to TEXT
+* Run `refine.py` to refine papers and save them in `./refined/` directory(use Standford CoreNLP Tool)
+* Run parse.py to generate `parse.bat`
+```javascript
+'java -cp "stanford-corenlp-full-2016-10-31/*" -Xmx12g edu.stanford.nlp.pipeline.StanfordCoreNLP -props "esl_paper.properties" -filelist tolist.txt -outputDirectory parsed 2> result.txt') 
+```
+Then run `parse.py` to parse papers into sentcens with POS Tagging
+* Deal with the words of all the sentcens.Run `tokens.py`, which can extract all the words and count the frequency then put the words into MongoDB(`common.tokens`)
+* Deal with the sentences.Run `build.py`, which can creat collection corresponding to each venue and save every sentence into collection
 
 ## The visual interface of corpus
 
