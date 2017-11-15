@@ -2,7 +2,7 @@
 
 * Download paper(PDF) on the Internet with pyspider and save it in the `./papers/` directory
 * Check if the format of paper is correct then remove and record the bad one(use `check_pdf.py`)
-* Run write.py to generate p2t.bat
+* Run `write.py` to generate p2t.bat
 ```javascript
 'pdftotext.exe -enc ASCII7 -eol unix -nopgbrk ./papers/a.pdf ./extracted/a.txt'
 ```
