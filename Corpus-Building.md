@@ -1,14 +1,17 @@
 ## Corpus building procedure
 
 * Download paper(PDF) on the Internet with pyspider and save it in the `./papers/` directory
-* Check if the format of paper is correct then remove and record the bad one(use `check_pdf.py`)
+* Check if the format of paper is correct then remove and record the bad one (use `check_pdf.py`)
 * Run `write.py` to generate `p2t.bat` and `parse.bat`
-```javascript
-'pdftotext.exe -enc ASCII7 -eol unix -nopgbrk ./papers/a.pdf ./extracted/a.txt'
+
+```shell
+pdftotext.exe -enc ASCII7 -eol unix -nopgbrk ./papers/a.pdf ./extracted/a.txt
 ```
-```javascript
-'java -cp "stanford-corenlp-full-2016-10-31/*" -Xmx12g edu.stanford.nlp.pipeline.StanfordCoreNLP -props "esl_paper.properties" -filelist tolist.txt -outputDirectory parsed 2> result.txt')
+
+```shell
+java -cp "stanford-corenlp-full-2016-10-31/*" -Xmx12g edu.stanford.nlp.pipeline.StanfordCoreNLP -props "esl_paper.properties" -filelist tolist.txt -outputDirectory parsed 2> result.txt
 ```
+
 * Run `p2t.bat` to convert PDF format of papers to TEXT
 * Run `refine.py` to refine papers and save them in `./refined/` directory(use Standford CoreNLP Tool)
 * Run `parse.bat` to parse papers into sentcens with POS Tagging
@@ -16,8 +19,9 @@
 * Deal with the sentences.Run `build.py`, which can creat collection corresponding to each venue and save every sentence into collection
 
 ## The visual interface of corpus
+The dashboard url is http://host:port/monitor/venue
 
-Use [Mongo 3T (formerly Robomongo)](https://robomongo.org/download) to connect 42 database
+Or simply use [Mongo 3T (formerly Robomongo)](https://robomongo.org/download) to connect 42 database
 
 ## MongoDB database design
 ```javascript
