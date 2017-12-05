@@ -78,12 +78,12 @@ This is for if you are working on the backend.
 Our typical collaboration workflow (called [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)):
 
 0. 克隆远端代码到本地 `git clone ...`，切换到开发分支 `git checkout dev` ，基于开发分支创建自己的分支 `git branch <branch-name>`
-1. **修改前** 用 `git branch` 和 `git pull` 命令，保证永远在正确的分支的最尖端基础上修改。（善用Github网站，多点点上面的各种按钮，比如点击右上角 **Fork按钮旁边的数字** 可以查看远端代码的分支和提交状态）
+1. **修改前** 每次用 `git branch` 、 `git checkout` 和 `git pull` 命令，保证永远在正确的分支的最尖端基础上修改。（善用Github网站，多点点上面的各种按钮，比如点击右上角 **Fork按钮旁边的数字** 可以查看远端代码的分支和提交状态）
 
-    1.1. 如果本地彻底改乱了，则用 `git reset --hard origin/<branch>` 命令强行重置成远端的版本，或者直接删除本地分支重新pull
+    1.1. 如果本地彻底改乱了，则用 `git reset --hard origin/<branch>` 命令强行重置成远端的版本，或者直接 `git branch -d <branch>` 删除本地分支重新checkout和pull
 
-2. **提交前** 先 `git pull` ；如果有冲突pull失败，则运行 `git stash` `git pull` `git stash pop` 的组合，并解决冲突的文件
-3. **查看修改**，用 `git status` 和 `git diff` ，整理规范代码，只 `git add` 确实要提交的文件
+2. **提交前** 每次先 `git pull` ；如果有冲突pull失败，则运行 `git stash` `git pull` `git stash pop` 的组合，并解决冲突的文件
+3. **查看修改**，每次用 `git status` 和 `git diff` ，整理规范代码，只 `git add` 确实要提交的文件
 4. **提交修改** `git commit -m "Write an understandable summary"` ，完成一个完整功能会累积1或多次commit，本地提交不满意可以 `--amend` 追加或合并或删除等，直到整理成条理清晰的提交记录
 5. **推送提交** 到远端 `git push` ；一旦push到远端即永久共享给所有人，无法反悔，所以 **保证每次push的应为能正常运行的版本**
 6. **代码审核** ，Github网站的每次提交都有一个页面用来检查提交，可以逐行评论和讨论
