@@ -39,10 +39,10 @@ users {_id: uid, field: 1~9, pub_corpora: [$corpora.db, ], pri_corpus: $corpora.
 tokens {_id: 1~N, t: string, tf, df}
 poss {_id: 1~45, dt}
 deps {_id: 1~4, pt}
-// 句字
+// 句子
 db.sentences:
 $common.corpora.db {p: $common.uploads._id, t: [], d: []}
-    t {'i', 'w', 'l', 'pt'}
+    t {'i', 'w', 'l', 'pt'} // pt是词性标注
     d {'dt', 'l1', 'i1', 'l2', 'i2'}
 // 内部状态定义
 Valid status of common.files:
