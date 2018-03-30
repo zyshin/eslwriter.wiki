@@ -58,6 +58,8 @@ HTML + CSS + jQuery基础:
 * [Basics](http://v3.bootcss.com/css/)
 * [Components](http://v3.bootcss.com/components/)
 * [Advanced Components](http://v3.bootcss.com/javascript/)
+* [Helper classes list](https://bootstrapcreative.com/resources/bootstrap-3-css-classes-index/)
+* [Layout builder](http://www.ibootstrap.cn/)
 * [Make a website](https://www.codecademy.com/learn/make-a-website)
 
 [Django](https://docs.djangoproject.com/en/1.11/)
